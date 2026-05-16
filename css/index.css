@@ -1,0 +1,353 @@
+/*===== GOOGLE FONTS =====*/
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/*===== VARIABLES CSS =====*/
+:root{
+
+  /*===== Font weight =====*/
+  --font-medium: 500;
+  --font-semi-bold: 600;
+  --font-bold: 700;
+
+  /*===== Colores =====*/
+  --dark-color: #111111;
+  --dark-color-light: #888888;
+  --white-color: #FFFFFF;
+  --body-color: #F5F1EB;
+  --container-color: #FFFFFF;
+  --first-color: #222222;
+
+  /*===== Font and typography =====*/
+  --body-font: 'Poppins', sans-serif;
+
+  --big-font-size: 2rem;
+  --h2-font-size: 1.5rem;
+  --normal-font-size: .938rem;
+  --small-font-size: .813rem;
+
+  /*===== Margenes =====*/
+  --mb-1: .5rem;
+  --mb-2: 1rem;
+  --mb-3: 1.5rem;
+  --mb-4: 2rem;
+  --mb-5: 2.5rem;
+
+  /*===== z index =====*/
+  --z-fixed: 100;
+
+  /*===== Rotate img =====*/
+  --rotate-img: rotate(-20deg);
+}
+
+/*===== BASE =====*/
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  font-family: var(--body-font);
+  background-color: var(--body-color);
+  color: var(--dark-color);
+}
+
+h1, h2, h3{
+  font-weight: var(--font-semi-bold);
+}
+
+ul{
+  list-style: none;
+}
+
+a{
+  text-decoration: none;
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*===== CLASS CSS ===== */
+.section{
+  padding: 5rem 0 2rem;
+}
+
+.section-title{
+  position: relative;
+  font-size: var(--h2-font-size);
+  margin-bottom: var(--mb-4);
+  text-align: center;
+}
+
+/*===== LAYOUT =====*/
+.container{
+  max-width: 1024px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.l-main{
+  overflow: hidden;
+}
+
+/*===== NAV =====*/
+.header{
+  width: 100%;
+  background-color: var(--container-color);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: var(--z-fixed);
+  box-shadow: 0 2px 10px rgba(0,0,0,.1);
+}
+
+.nav{
+  height: 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav__logo{
+  font-weight: var(--font-bold);
+  color: var(--dark-color);
+  font-size: 1.2rem;
+}
+
+.nav__list{
+  display: flex;
+  column-gap: 2rem;
+}
+
+.nav__link{
+  color: var(--dark-color);
+  font-weight: var(--font-medium);
+  transition: .3s;
+}
+
+.nav__link:hover{
+  color: var(--dark-color-light);
+}
+
+/*Show menu*/
+.show{
+  right: 0;
+}
+
+/*Active link*/
+.active{
+  color: var(--dark-color-light);
+}
+
+/*Change color header*/
+.scroll-header{
+  background-color: var(--container-color);
+}
+
+/*===== HOME =====*/
+.home{
+  padding-top: 7rem;
+}
+
+.home__container{
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.home__title{
+  font-size: var(--big-font-size);
+  margin-bottom: var(--mb-2);
+}
+
+.home__description{
+  margin-bottom: var(--mb-4);
+  color: var(--dark-color-light);
+}
+
+.home__img{
+  width: 350px;
+  justify-self: center;
+}
+
+/*BUTTONS*/
+.button{
+  display: inline-block;
+  background-color: #232222;
+  color: var(--white-color);
+  padding: 1rem 2rem;
+  font-weight: var(--font-medium);
+  border-radius: .5rem;
+  transition: .3s;
+}
+
+.button:hover{
+  background-color: #333333;
+}
+
+/*===== FEATURED =====*/
+.featured__container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 2rem;
+}
+
+.featured__card{
+  background-color: var(--container-color);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  text-align: center;
+  transition: .3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.featured__card:hover{
+  transform: translateY(-8px);
+}
+
+.featured__img{
+  width: 180px;
+  height: 180px;      
+  object-fit: contain;
+  margin: 0 auto var(--mb-2);
+}
+
+.featured__name{
+  margin-bottom: var(--mb-1);
+  min-height: 40px;
+}
+
+.featured__price{
+  color: var(--dark-color-light);
+  margin-top: auto;
+}
+
+/*===== COLLECTION =====*/
+.collection{
+  background-color: #ECE7DE;
+}
+
+
+.shop__container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 2rem;
+}
+
+.shop__card{
+  background-color: var(--container-color);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  text-align: center;
+  transition: .3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,.08);
+}
+
+.shop__card:hover{
+  transform: translateY(-8px);
+}
+
+.shop__img{
+  width: 180px;
+  margin: 0 auto var(--mb-2);
+}
+
+.shop__name{
+  margin-bottom: var(--mb-1);
+}
+
+.shop__price{
+  color: var(--dark-color-light);
+  font-weight: var(--font-medium);
+}
+
+/*===== OFFER =====*/
+.offer{
+  background-color: var(--dark-color);
+  color: var(--white-color);
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.offer__title{
+  font-size: 2rem;
+  margin-bottom: var(--mb-3);
+}
+
+/*===== NEW COLLECTION  =====*/
+.about__text{
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  line-height: 1.8;
+  color: var(--dark-color-light);
+}
+
+/*===== NEWSLETTER =====*/
+.contact{
+  text-align: center;
+}
+
+.contact p{
+  margin-bottom: var(--mb-1);
+  color: var(--dark-color-light);
+}
+
+/*===== FOOTER =====*/
+.footer{
+  background-color: var(--dark-color);
+  color: var(--white-color);
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 4rem;
+}
+
+.footer__copy{
+  font-size: var(--small-font-size);
+}
+
+/* ===== MEDIA QUERIES=====*/
+@media screen and (max-width: 768px){
+
+  .nav__list{
+    column-gap: 1rem;
+  }
+
+  .home__container{
+    text-align: center;
+  }
+
+  .home__img{
+    width: 250px;
+  }
+
+  .home__title{
+    font-size: 1.8rem;
+  }
+}
+
+@media screen and (max-width: 576px){
+
+  .featured__container,
+  .shop__container{
+    grid-template-columns: 1fr;
+  }
+
+  .nav{
+    flex-direction: column;
+    height: auto;
+    padding: 1rem 0;
+    row-gap: 1rem;
+  }
+}
